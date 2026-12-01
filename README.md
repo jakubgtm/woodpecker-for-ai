@@ -14,7 +14,7 @@ Copy this into ChatGPT, Claude or any AI chat that can open links, then add your
 
 ```
 Read this file first and follow the instructions at the top of it:
-https://raw.githubusercontent.com/OWNER/woodpecker-for-ai/main/WOODPECKER-FOR-AI.md
+https://raw.githubusercontent.com/jakubgtm/woodpecker-for-ai/main/WOODPECKER-FOR-AI.md
 
 Then answer my question about Woodpecker:
 [paste your question or requirements here]
