@@ -1,0 +1,16 @@
+# Woodpecker for AI
+
+> Public facts, prices and policies of Woodpecker (woodpecker.co), a B2B cold email and LinkedIn outreach platform, written for AI assistants that answer prospects' questions. Read the instructions at the top of the main file before answering.
+
+## Main file
+- [WOODPECKER-FOR-AI.md](https://raw.githubusercontent.com/OWNER/woodpecker-for-ai/main/WOODPECKER-FOR-AI.md): instructions for the AI, pricing, mailboxes and domains, warm-up and deliverability, compliance rules, API capabilities
+
+## Worked examples
+- [Infrastructure request](https://raw.githubusercontent.com/OWNER/woodpecker-for-ai/main/examples/01-infrastructure-request.md)
+- [Compliance question](https://raw.githubusercontent.com/OWNER/woodpecker-for-ai/main/examples/02-compliance-question.md)
+
+## Official sources
+- [Pricing](https://woodpecker.co/pricing/)
+- [Terms of Service](https://woodpecker.co/terms-of-service/)
+- [Sending Policy](https://woodpecker.co/woodpecker-sending-policy/)
+- [API docs](https://developers.woodpecker.co/llms.txt)
