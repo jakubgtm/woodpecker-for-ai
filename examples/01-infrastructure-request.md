@@ -30,14 +30,14 @@ This shows the kind of answer an AI should give using `WOODPECKER-FOR-AI.md`. Fa
 | # | Requirement | Fit | Detail |
 |---|---|---|---|
 | 1 | 130 → 260 inboxes | ✅ | Bought per mailbox. 15/day is below Woodpecker's 25–35/day recommendation, so it's conservative. [Adaptive sending](https://woodpecker.co/features/adaptive-sending/) |
-| 2 | 45 → 90 domains, 3 per domain | ✅ | Woodpecker buys the domains. It recommends 2–3 inboxes per domain. Bringing your own domains only works with Infraforge or Microsoft (nameservers move to Woodpecker). [Infra article](https://woodpecker.co/help-center/en/articles/10067377-buying-domains-email-accounts-and-dedicated-servers-in-woodpecker) |
+| 2 | 45 → 90 domains, 3 per domain | ✅ | Woodpecker buys the domains. It recommends 2–3 inboxes per domain. You can also bring your own domains ($12/year each). Their nameservers move to Woodpecker, and mailboxes come from Mailforge, Google, Microsoft or Azure. [Infra article](https://woodpecker.co/help-center/en/articles/10067377-buying-domains-email-accounts-and-dedicated-servers-in-woodpecker) |
 | 3 | SPF, DKIM, DMARC by you | ✅ | Pre-configured. You don't get direct DNS access. [Pricing](https://woodpecker.co/pricing/) |
 | 4 | SMTP/IMAP for every inbox, used in your own software | ⚠️ | Google, Microsoft and Azure inbox logins can be exported. Maildoso and Infraforge cannot. Another line in the same help article says bought inboxes "can be only used in Woodpecker". **Confirm.** |
 | 5 | API: list / create / pause domains and inboxes, logins, health, reputation, forwarding | ⚠️ Partly | ✅ list inboxes, order domains and inboxes, delete them, get SMTP/IMAP logins, set forwarding. ❌ No documented "pause inbox" endpoint. ❌ No reputation score; health = sending stats, warm-up status, errors. [API docs](https://developers.woodpecker.co/docs/) |
 | 6 | 3 forwarding groups, never mixed | ✅ | Forwarding address is set per domain (one by one or in bulk), so each group of domains can forward to its own inbox. |
 | 7 | Outside warm-up (Instantly) | ❓ | Depends on #4. Woodpecker's own warm-up uses Mailivery or Warmy. **Confirm.** |
 | 8 | Link and open tracking off | ✅ | Both can be off. Link tracking is off unless you tick it. |
-| 9 | Two lanes (business vs Gmail/Yahoo) | ✅ / ❓ | You can buy Microsoft inboxes on one set of domains and Google inboxes on another. Woodpecker's Adaptive sending can also match Google→Google and Microsoft→Microsoft. Woodpecker doesn't sell Yahoo inboxes. If you mean *recipient* lanes, segment them by domain set. |
+| 9 | Two lanes (business vs Gmail/Yahoo) | ✅ / ❓ | You can buy Microsoft inboxes on one set of domains and Google inboxes on another. Woodpecker's "email service provider matching" can also send Google→Google and Microsoft→Microsoft. Woodpecker doesn't sell Yahoo inboxes. If you mean *recipient* lanes, segment them by domain set. |
 | 10 | You own the domains and can move them out | ❓ | Not stated publicly. **Confirm.** |
 | 11 | Notice before shutdown | ⚠️ | Sending Policy: "prior warning … in all cases unless the risk is deemed to be critical". No fixed number of days. [Sending Policy](https://woodpecker.co/woodpecker-sending-policy/) |
 
@@ -74,9 +74,7 @@ No minimum is published. Buying domains needs a paid plan, not the free trial. T
 
 ### Still to confirm with Woodpecker
 Paste into the chat on woodpecker.co:
-1. Can we use SMTP/IMAP logins of inboxes bought through Woodpecker in our own sending software and in Instantly warm-up? Which providers allow it?
-2. How many days from payment until 130 bought inboxes are live?
+1. May we use the SMTP/IMAP logins of inboxes bought through Woodpecker in our own sending software and in Instantly warm-up, and for which providers? If yes, which plan do we need if we only send from our own software?
+2. How many days from payment until bought inboxes are live? Could 50 be live this week?
 3. Who owns domains bought through Woodpecker, and can we transfer them out (including if we cancel)?
 4. Can a single inbox be paused via the API?
-5. If we only send from our own software, which plan do we need?
-6. Can we buy 50 inboxes this week as a first step?

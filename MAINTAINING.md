@@ -20,7 +20,9 @@ Today these are "not stated publicly", so every AI tells the prospect to ask:
 - Who owns domains bought through Woodpecker and how to transfer them out; what happens to them on cancellation.
 - Pausing a single mailbox via API.
 - Whether every mailbox bought through Woodpecker needs its own paid warm-up slot.
-- Whether the HubSpot/Pipedrive/Salesforce sync needs the $20 integrations add-on (the pricing label suggests yes).
+- Whether the HubSpot/Pipedrive sync needs the $20 integrations add-on (the pricing label suggests yes), and whether Salesforce is supported (not on the pricing page).
+- Warm-up partners: the warm-up page says Mailivery or Warmy, the pricing page also lists Mailreef.
+- Domain price: pricing page says ~$12/year, the infra help article says $13–20/year.
 - Days of notice before a suspension.
 - Trial limit: pricing page says 500 emails, Billing FAQ says 100.
 - Whether contacts the sender collects from public sources count as a "list" under the Sending Policy's consent wording.

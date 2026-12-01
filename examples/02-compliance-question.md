@@ -27,7 +27,7 @@ What Woodpecker's [Terms of Service](https://woodpecker.co/terms-of-service/) sa
 - You must follow the law of your country **and** of the recipients' countries (here both are Slovakia).
 
 Two points to check with Woodpecker, because its public documents don't cover them directly:
-- The [Sending Policy](https://woodpecker.co/woodpecker-sending-policy/) is stricter than the Terms. It refers to "clear, explicit and provable consent" and warns against **bought, exchanged or rented** lists. You don't buy lists, but the policy doesn't say how it treats addresses you collect yourself from public websites.
+- The [Sending Policy](https://woodpecker.co/woodpecker-sending-policy/) says emails go out "only with prior consent or an equivalent legal ground". Your Slovak legal exception would be that ground. The policy then describes "clear, explicit and provable consent" and warns against **bought, exchanged or rented** lists. You don't buy lists, but it doesn't say how it treats addresses you collect yourself from public websites.
 - The terms say "B2B" but don't mention **public-sector bodies** like municipalities.
 
 ### 2. Individual approval or an exception?
@@ -39,12 +39,12 @@ Woodpecker's own guidance is relevant to your plan:
 
 ### 3. Import contacts and send from your own domain?
 Yes.
-- Import prospects from CSV or Excel, up to 20,000 per upload. [CSV guide](https://woodpecker.co/help-center/en/articles/5241895-our-csv-and-excel-file-guide-importing-prospects)
+- Import prospects from CSV or Excel. [CSV guide](https://woodpecker.co/help-center/en/articles/5241895-our-csv-and-excel-file-guide-importing-prospects)
 - Connect your company mailbox: Google and Microsoft in one click, any other provider via SMTP/IMAP. [Guide](https://woodpecker.co/help-center/en/articles/5234613-how-to-connect-a-custom-email-account-to-woodpecker)
 - Automated follow-up sequences, an unsubscribe link, and a blacklist that stops emails to anyone who opted out.
 
 ### 4. Extra requirements and limits
-- **Sending Policy limits:** bounce rate under 8%, spam complaints under 0.08% (never more than 50/day), opt-outs under 1.4%, invalid addresses under 4%, no spam traps. Going over can lead to suspension, normally with a prior warning.
+- **Sending Policy limits:** bounce rate under 8%, spam complaints under 0.08% when sending over 1,000 (never more than 50/day), opt-outs under 1.4%, invalid addresses under 4%, no spam traps. Going over can lead to suspension, normally with a prior warning.
 - **Volume:** Woodpecker recommends 25–35 emails per mailbox per day. 300 municipalities from one mailbox is about 2 weeks at that pace, or about a week with two mailboxes.
 - **Verify the list first.** Email verification is unlimited and included, and it helps keep bounces low.
 - **Data protection:** the DPA applies automatically (no signature needed). Data is hosted in the EU (OVHcloud, France). [Legal FAQ](https://woodpecker.co/legal-faqs/)
